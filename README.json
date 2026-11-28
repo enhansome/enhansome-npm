@@ -19,7 +19,7 @@
             "open_issues": 15,
             "owner": "max-mapper",
             "repo": "art-of-node",
-            "stars": 9857,
+            "stars": 9856,
             "topics": []
           },
           "first_seen": "2026-08-29T00:03:06.707Z"
@@ -101,7 +101,7 @@
                 "open_issues": 12,
                 "owner": "voidcosmos",
                 "repo": "npkill",
-                "stars": 9723,
+                "stars": 9729,
                 "topics": [
                   "build-artifacts",
                   "cleaner",
@@ -176,7 +176,7 @@
                 "open_issues": 412,
                 "owner": "semantic-release",
                 "repo": "semantic-release",
-                "stars": 24204,
+                "stars": 24207,
                 "topics": [
                   "automation",
                   "changelog",
@@ -210,7 +210,7 @@
                 "open_issues": 7,
                 "owner": "release-it",
                 "repo": "release-it",
-                "stars": 9086,
+                "stars": 9085,
                 "topics": [
                   "automation",
                   "bump",
@@ -349,10 +349,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T22:00:21Z",
-                "open_issues": 29,
+                "open_issues": 30,
                 "owner": "verdaccio",
                 "repo": "verdaccio",
-                "stars": 18020,
+                "stars": 18022,
                 "topics": [
                   "docker",
                   "helm",
@@ -651,7 +651,7 @@
                 "id": 20633857,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-22T04:50:52Z",
+                "last_commit": "2026-11-28T09:39:48Z",
                 "open_issues": 232,
                 "owner": "dylang",
                 "repo": "npm-check",
@@ -1092,7 +1092,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "read-package-up",
-                "stars": 267,
+                "stars": 269,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:03:06.707Z"
@@ -1113,7 +1113,7 @@
                 "open_issues": 20,
                 "owner": "npm",
                 "repo": "normalize-package-data",
-                "stars": 205,
+                "stars": 206,
                 "topics": [
                   "npm-cli"
                 ]
@@ -1254,7 +1254,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "npm-run-path",
-                "stars": 110,
+                "stars": 111,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:03:06.707Z"
@@ -1446,7 +1446,7 @@
             "open_issues": 2055,
             "owner": "yarnpkg",
             "repo": "yarn",
-            "stars": 41457,
+            "stars": 41459,
             "topics": [
               "javascript",
               "npm",
@@ -1468,11 +1468,11 @@
             "id": 50565430,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T23:33:09Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-28T21:35:33Z",
+            "open_issues": 6,
             "owner": "pnpm",
             "repo": "pnpm",
-            "stars": 37170,
+            "stars": 37179,
             "topics": [
               "dependency-manager",
               "install",
@@ -1499,7 +1499,7 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-23T22:31:31Z",
-            "open_issues": 882,
+            "open_issues": 885,
             "owner": "npm",
             "repo": "cli",
             "stars": 10284,
@@ -1567,7 +1567,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:37:27.303Z",
+    "last_updated": "2026-11-28T22:11:03.723Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome npm resources and tips",
